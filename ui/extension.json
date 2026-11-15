@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "extensionId": "org.fleet.history",
+  "pages": [
+    {
+      "id": "log",
+      "title": "Torrent History",
+      "route": "/ext/org.fleet.history/log"
+    }
+  ],
+  "actions": [
+    {
+      "id": "scan-now",
+      "label": "Scan now",
+      "target": "global",
+      "primary": true
+    },
+    {
+      "id": "list-log",
+      "label": "Show history",
+      "target": "global"
+    },
+    {
+      "id": "export-csv",
+      "label": "Export CSV",
+      "target": "global"
+    },
+    {
+      "id": "clear-log",
+      "label": "Clear history",
+      "target": "global",
+      "danger": true
+    }
+  ],
+  "panels": [
+    {
+      "id": "history-settings",
+      "title": "History",
+      "placement": "settings"
+    }
+  ],
+  "forms": [
+    {
+      "id": "history-settings",
+      "title": "History settings",
+      "fields": [
+        {
+          "name": "enabled",
+          "label": "Enabled",
+          "kind": "boolean",
+          "help": "Master switch for this worker."
+        },
+        {
+          "name": "logAddition",
+          "label": "Log additions",
+          "kind": "boolean"
+        },
+        {
+          "name": "logFinish",
+          "label": "Log finishes",
+          "kind": "boolean"
+        },
+        {
+          "name": "logDeletion",
+          "label": "Log deletions",
+          "kind": "boolean"
+        },
+        {
+          "name": "limit",
+          "label": "Max events kept",
+          "kind": "number",
+          "required": true
+        },
+        {
+          "name": "intervalSec",
+          "label": "Scan interval (seconds)",
+          "kind": "number",
+          "required": true,
+          "help": "How often the worker wakes up.",
+          "placeholder": "60",
+          "advanced": true
+        }
+      ],
+      "description": "Keep a short history of adds and finishes for audits.",
+      "loadMethod": "ext.history.getSettings",
+      "submitMethod": "ext.history.saveSettings"
+    }
+  ]
+}

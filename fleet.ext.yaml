@@ -1,0 +1,20 @@
+schema: 1
+id: org.fleet.history
+name: Torrent History
+description: Record when torrents are added, finished, or removed.
+version: 1.0.1
+api: ">=1.0.0 <2.0.0"
+engines:
+  - rtorrent
+capabilities:
+  - torrents.read
+  - storage.read
+  - storage.write
+  - jobs.schedule
+frontend:
+  type: declarative
+  entry: ui/extension.json
+backend:
+  type: process
+  executable: bin/history-worker
+  protocol: jsonrpc-2
