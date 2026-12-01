@@ -1,0 +1,19 @@
+{
+  "actions.clear-log.label": "Clear history",
+  "actions.export-csv.label": "Export CSV",
+  "actions.list-log.label": "Show history",
+  "actions.scan-now.label": "Scan now",
+  "forms.history-settings.description": "Keep a short history of adds and finishes for audits.",
+  "forms.history-settings.fields.enabled.help": "Master switch for this worker.",
+  "forms.history-settings.fields.enabled.label": "Enabled",
+  "forms.history-settings.fields.intervalSec.help": "How often the worker wakes up.",
+  "forms.history-settings.fields.intervalSec.label": "Scan interval (seconds)",
+  "forms.history-settings.fields.intervalSec.placeholder": "60",
+  "forms.history-settings.fields.limit.label": "Max events kept",
+  "forms.history-settings.fields.logAddition.label": "Log additions",
+  "forms.history-settings.fields.logDeletion.label": "Log deletions",
+  "forms.history-settings.fields.logFinish.label": "Log finishes",
+  "forms.history-settings.title": "History settings",
+  "pages.log.title": "Torrent History",
+  "panels.history-settings.title": "History"
+}

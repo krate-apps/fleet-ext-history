@@ -1,0 +1,19 @@
+{
+  "actions.clear-log.label": "Effacer l’historique",
+  "actions.export-csv.label": "Exporter CSV",
+  "actions.list-log.label": "Afficher l’historique",
+  "actions.scan-now.label": "Scanner maintenant",
+  "forms.history-settings.description": "Conserve un court historique des ajouts et finitions pour audit.",
+  "forms.history-settings.fields.enabled.help": "Interrupteur principal de ce worker.",
+  "forms.history-settings.fields.enabled.label": "Activé",
+  "forms.history-settings.fields.intervalSec.help": "Fréquence de réveil du worker.",
+  "forms.history-settings.fields.intervalSec.label": "Scan intervalle (secondes)",
+  "forms.history-settings.fields.intervalSec.placeholder": "60",
+  "forms.history-settings.fields.limit.label": "Événements conservés (max)",
+  "forms.history-settings.fields.logAddition.label": "Journaliser les ajouts",
+  "forms.history-settings.fields.logDeletion.label": "Journaliser les suppressions",
+  "forms.history-settings.fields.logFinish.label": "Journaliser les finitions",
+  "forms.history-settings.title": "Historique settings",
+  "pages.log.title": "Torrent Historique",
+  "panels.history-settings.title": "Historique"
+}

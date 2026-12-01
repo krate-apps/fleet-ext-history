@@ -1,33 +1,33 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.history",
   "pages": [
     {
       "id": "log",
-      "title": "Torrent History",
+      "title": "pages.log.title",
       "route": "/ext/org.fleet.history/log"
     }
   ],
   "actions": [
     {
       "id": "scan-now",
-      "label": "Scan now",
+      "label": "actions.scan-now.label",
       "target": "global",
       "primary": true
     },
     {
       "id": "list-log",
-      "label": "Show history",
+      "label": "actions.list-log.label",
       "target": "global"
     },
     {
       "id": "export-csv",
-      "label": "Export CSV",
+      "label": "actions.export-csv.label",
       "target": "global"
     },
     {
       "id": "clear-log",
-      "label": "Clear history",
+      "label": "actions.clear-log.label",
       "target": "global",
       "danger": true
     }
@@ -35,53 +35,53 @@
   "panels": [
     {
       "id": "history-settings",
-      "title": "History",
+      "title": "panels.history-settings.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "history-settings",
-      "title": "History settings",
+      "title": "forms.history-settings.title",
       "fields": [
         {
           "name": "enabled",
-          "label": "Enabled",
+          "label": "forms.history-settings.fields.enabled.label",
           "kind": "boolean",
-          "help": "Master switch for this worker."
+          "help": "forms.history-settings.fields.enabled.help"
         },
         {
           "name": "logAddition",
-          "label": "Log additions",
+          "label": "forms.history-settings.fields.logAddition.label",
           "kind": "boolean"
         },
         {
           "name": "logFinish",
-          "label": "Log finishes",
+          "label": "forms.history-settings.fields.logFinish.label",
           "kind": "boolean"
         },
         {
           "name": "logDeletion",
-          "label": "Log deletions",
+          "label": "forms.history-settings.fields.logDeletion.label",
           "kind": "boolean"
         },
         {
           "name": "limit",
-          "label": "Max events kept",
+          "label": "forms.history-settings.fields.limit.label",
           "kind": "number",
           "required": true
         },
         {
           "name": "intervalSec",
-          "label": "Scan interval (seconds)",
+          "label": "forms.history-settings.fields.intervalSec.label",
           "kind": "number",
           "required": true,
-          "help": "How often the worker wakes up.",
-          "placeholder": "60",
+          "help": "forms.history-settings.fields.intervalSec.help",
+          "placeholder": "forms.history-settings.fields.intervalSec.placeholder",
           "advanced": true
         }
       ],
-      "description": "Keep a short history of adds and finishes for audits.",
+      "description": "forms.history-settings.description",
       "loadMethod": "ext.history.getSettings",
       "submitMethod": "ext.history.saveSettings"
     }
